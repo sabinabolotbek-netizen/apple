@@ -1,0 +1,43 @@
+body{
+    background: #ffe6f2;
+    font-family: arial;
+}
+title{
+    text-align: center;
+    color: #ff2e93;
+    font-size: 40PX;
+}
+.COMICS{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.card{
+    background: white;
+    width: 220px;
+    padding: 15px;
+    border-radius: 20px;
+    text-align: center;
+}
+.card img{
+width: 100%;
+border-radius: 10px;
+}
+.price{
+    color: #ff2e93;
+    font-size: 22px;
+    font-weight: bold;
+}
+button{
+    background: #ff2e93;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+.parent{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
